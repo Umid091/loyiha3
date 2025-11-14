@@ -1,0 +1,1 @@
+print('asslomu aleykum umid')
